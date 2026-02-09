@@ -1,0 +1,7 @@
+{
+  "name": "Aura AI: Biometric Destiny",
+  "description": "A high-end, futuristic facial feature analysis tool that uses biometric scanning and Gemini AI to predict personality traits and future paths with a sleek, minimal interface.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
